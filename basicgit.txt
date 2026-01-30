@@ -1,0 +1,22 @@
+GIT
+
+yum install git -y
+//make a directory and copy the source code to your diretory.
+mkdir gitsensor
+cd gitsensor// git init
+
+***//cp /home/ec2-user/basicgit.txt .    //this dot is to copy to the present directory
+
+//Use the ls command to check whether the file has been copied or not.
+
+git add.   or git add basicgit.txt
+git commit -m "notes to go through about the git"
+
+git branch test
+
+git remote -v
+
+git remote add apollo https://github.com/Premkumar61287/gitnotes.git
+
+git push -u apollo test
+
